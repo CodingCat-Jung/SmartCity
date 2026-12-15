@@ -1,0 +1,31 @@
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Raw / Temporary Data
+data/raw/
+*.tmp
+~$*.xlsx
+~$*.docx
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
